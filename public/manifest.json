@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "IEP Wallet",
+  "description": "Wallet for Infinity Economics (XIN): accounts, balances, transfers.",
+  "version": "0.1.0",
+  "minimum_chrome_version": "116",
+  "action": {
+    "default_title": "IEP Wallet",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["storage", "alarms"],
+  "host_permissions": [
+    "https://apps.infinity-economics.io/*",
+    "https://apps2.infinity-economics.io/*",
+    "https://apps-test.infinity-economics.io/*",
+    "http://localhost:9875/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'"
+  }
+}

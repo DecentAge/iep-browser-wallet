@@ -1,0 +1,31 @@
+{
+  "name": "iep-wallet-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Infinity Economics (XIN) browser wallet extension",
+  "license": "GPL-2.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "dev": "vite build --watch --mode development",
+    "build": "tsc --noEmit && vite build",
+    "package": "npm run build && cd dist && zip -qr ../iep-wallet-extension.zip .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.4.0",
+    "@scure/bip39": "2.4.0",
+    "preact": "10.29.8"
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.7",
+    "@preact/preset-vite": "2.10.6",
+    "@types/chrome": "0.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.3.0",
+    "vitest": "5.0.1"
+  }
+}

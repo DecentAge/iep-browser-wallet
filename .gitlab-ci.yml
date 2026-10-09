@@ -1,0 +1,26 @@
+stages:
+  - test
+  - build
+
+default:
+  image: node:22-alpine
+  tags:
+    - ci-cd
+
+test:
+  stage: test
+  script:
+    - npm ci
+    - npm run typecheck
+    - npm test
+
+build:
+  stage: build
+  script:
+    - apk add --no-cache zip
+    - npm ci
+    - npm run package
+  artifacts:
+    expire_in: 30 days
+    paths:
+      - iep-wallet-extension.zip
