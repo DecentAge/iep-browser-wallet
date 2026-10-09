@@ -55,7 +55,7 @@ Node 22 (`.nvmrc`).
 npm install          # .npmrc sets legacy-peer-deps (npm 10 trips over vitest's optional peers)
 npm test             # unit tests, incl. vectors from iep-node
 npm run build        # -> dist/, load it via chrome://extensions -> "Load unpacked"
-npm run package      # -> iep-wallet-extension.zip
+npm run package      # -> iep-browser-wallet.zip
 ```
 
 `test/vectors/node-*.json` are produced by the real node code

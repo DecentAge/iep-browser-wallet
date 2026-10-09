@@ -23,4 +23,4 @@ build:
   artifacts:
     expire_in: 30 days
     paths:
-      - iep-wallet-extension.zip
+      - iep-browser-wallet.zip
